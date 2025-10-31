@@ -38,8 +38,8 @@ The Default color choices I wrote are as follows:
     "vocals": 13,
     "synth": 19,
     "hats": 15,
-    "quarternote": 7,
-    "sixteenthnote": 17,
+    "fx": 7,
+    "noise": 17,
     "openhat": 21,
     "kick": 29,
     "snare": 64
